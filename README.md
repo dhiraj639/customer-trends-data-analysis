@@ -29,8 +29,8 @@ The goal of this project is to simulate a corporate-grade end-to-end data analyt
 1. **Clone the repository**
 
 ```bash
-   git clone https://github.com/dhiraj639/<your-repository>.git
-   cd <your-repository>
+   git clone https://github.com/dhiraj639/customer-trends-analysis.git
+   cd customer-trends-analysis
    ```
 
 2. **Open Customer\_Shopping\_Behavior\_Analysis.ipynb notebook**
